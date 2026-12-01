@@ -1,0 +1,14 @@
+{
+  "name": "idea-check",
+  "description": "The idea-check plugin: research a tech project idea and get a verdict on whether to build it.",
+  "owner": {
+    "name": "Naor Gavriel"
+  },
+  "plugins": [
+    {
+      "name": "idea-check",
+      "source": "./",
+      "description": "Research a tech project idea, have an advocate and a critic argue it, and get a judge's verdict on whether to build it."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "idea-check",
+  "version": "0.1.0",
+  "description": "Research a tech project idea, have an advocate and a critic argue it, and get a judge's verdict on whether to build it.",
+  "author": {
+    "name": "Naor Gavriel"
+  },
+  "repository": "https://github.com/NaorGavriel/idea-check",
+  "keywords": ["subagents", "research", "decision", "side-project"]
+}
